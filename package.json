@@ -1,0 +1,31 @@
+{
+  "name": "clean-backend-ia",
+  "version": "1.0.0",
+  "description": "Backend example using Clean Architecture, automated testing, SQLite, and AI-assisted development with OpenCode and LLMs",
+  "type": "module",
+  "scripts": {
+    "start": "echo \"Error: no test specified\" && exit 1",
+    "dev": "echo \"Error: no test specified\" && exit 1",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "typecheck": "echo \"Error: no test specified\" && exit 1"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "typescript": "~5.9.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MLahuasi/clean-backend-ai.git"
+  },
+  "keywords": [],
+  "author": "MLahuasi",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/MLahuasi/clean-backend-ai/issues"
+  },
+  "homepage": "https://github.com/MLahuasi/clean-backend-ai#readme"
+}
